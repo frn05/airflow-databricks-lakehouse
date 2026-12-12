@@ -1,0 +1,8 @@
+# Integração entre Apache Airflow e Databricks
+apache-airflow-providers-databricks==7.25.0
+
+# SDK oficial para comunicação com a API Databricks
+databricks-sdk
+
+# Consumo de APIs externas
+requests>=2.32.0,<3

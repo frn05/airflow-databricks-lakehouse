@@ -1,4 +1,5 @@
 
+import os
 import io
 import json
 import re
@@ -24,19 +25,20 @@ BASE_VOLUME_PATH = (
     "/Volumes/workspace/default/raw_landing/products"
 )
 
+NOTEBOOK_ROOT = os.getenv(
+    "DATABRICKS_NOTEBOOK_ROOT", "/Workspace/Shared/airflow_databricks_lakehouse"
+)
+
 NOTEBOOK_BRONZE = (
-    "/Workspace/Users/frnrocha10@gmail.com/"
-    "airflow_databricks_lakehouse/01_bronze_products"
+    f"{NOTEBOOK_ROOT}/01_bronze_products"
 )
 
 NOTEBOOK_SILVER = (
-    "/Workspace/Users/frnrocha10@gmail.com/"
-    "airflow_databricks_lakehouse/02_silver_products"
+    f"{NOTEBOOK_ROOT}/02_silver_products"
 )
 
 NOTEBOOK_GOLD = (
-    "/Workspace/Users/frnrocha10@gmail.com/"
-    "airflow_databricks_lakehouse/03_gold_products"
+    f"{NOTEBOOK_ROOT}/03_gold_products"
 )
 
 DATABRICKS_CONN_ID = "databricks_default"

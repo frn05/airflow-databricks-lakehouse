@@ -285,10 +285,7 @@ airflow-databricks-lakehouse/
 ├── requirements.txt
 ├── dags/
 │   ├── .airflowignore
-│   ├── databricks_connection_test.py
-│   ├── databricks_volume_write_test.py
 │   ├── ecommerce_lakehouse_pipeline.py
-│   ├── exampledag.py
 │   └── ingest_products.py
 ├── docs/
 │   └── images/
